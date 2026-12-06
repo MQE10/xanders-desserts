@@ -1,0 +1,18 @@
+{
+  "_ayuda": "Opcional. Clave = nombre del archivo en minúsculas, sin tildes y con guiones (ej. 'Chocotón Mini - 25.jpg' -> chocoton-mini). Campos: descripcion, tamano, orden, etiquetas, opciones, nutricion, disponible.",
+  "chocoton-mini": { "orden": 1, "tamano": "150 g", "descripcion": "Pequeño y esponjoso, con chocolate y frutas confitadas." },
+  "chocoton-mediano": { "orden": 2, "tamano": "600 g", "descripcion": "El ideal para compartir en la mesa navideña." },
+  "chocoton-grande": { "orden": 3, "tamano": "800 g", "descripcion": "Para reuniones grandes, con todo el sabor de la Navidad." },
+  "pack-navideno": { "orden": 4, "descripcion": "1 chocotón mini + 1 mediano en cajita cuadrada blanca y café con lazo.", "opciones": [{ "label": "Lazo", "values": ["Rojo", "Verde"] }] },
+  "limon": { "orden": 1, "descripcion": "Fresco, cremoso y con el toque justo de dulzura." },
+  "maracuya": { "orden": 2, "descripcion": "Un toque de maracuyá para una frescura natural." },
+  "chocolate-oreo": { "orden": 3, "descripcion": "Suave mousse sobre base de galleta de chocolate, decorado con Oreo." },
+  "fresa-con-chocolate": { "orden": 4, "descripcion": "Mousse de fresa sobre base de chocolate, con ralladura de chocolate negro." },
+  "arroz-con-leche": { "orden": 5, "descripcion": "Tradicional, cremoso y con el sabor de casa." },
+  "alfajores": { "orden": 6, "descripcion": "Clásicos, suaves y rellenos de dulce de leche." },
+  "mousse-light-de-limon": { "orden": 1, "tamano": "180 g", "descripcion": "Alto en proteína, sin azúcar refinada.", "nutricion": { "protein": 16, "kcal": 170 } },
+  "overnight-oats-proteico": { "orden": 2, "tamano": "200 g", "descripcion": "Avena con proteína, ideal post entrenamiento.", "nutricion": { "protein": 18, "kcal": 210 } },
+  "mousse-proteico-de-frutilla": { "orden": 3, "tamano": "190 g", "descripcion": "Ingredientes naturales y mucha proteína.", "nutricion": { "protein": 20, "kcal": 180 } },
+  "mousse-proteico-de-chocolate": { "orden": 4, "tamano": "180 g", "descripcion": "Chocolate intenso sin azúcar refinada.", "nutricion": { "protein": 19, "kcal": 190 } },
+  "pancakes-proteicos": { "orden": 5, "tamano": "220 g", "descripcion": "Esponjosos, con 24 g de proteína.", "nutricion": { "protein": 24, "kcal": 250 } }
+}
