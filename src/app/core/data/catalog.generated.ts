@@ -7,7 +7,7 @@ export const CATALOG: Product[] = [
     "name": "Chocotón Mini",
     "category": "chocotones",
     "description": "Pequeño y esponjoso, con chocolate y frutas confitadas.",
-    "price": 25,
+    "price": 26,
     "size": "150 g",
     "image": "img/productos/chocoton-mini.webp",
     "tags": [
